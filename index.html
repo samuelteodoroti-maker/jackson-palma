@@ -99,7 +99,7 @@ fieldset{border:0;padding:0;min-width:0}
 legend{font-family:var(--serif);font-size:1.5rem;padding:0;margin-bottom:12px}
 .escolhas{display:grid;gap:26px}
 .op{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-.op label{position:relative;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;background:var(--papel);border-radius:4px;padding:10px 8px 10px;font-size:1rem;line-height:1.15;text-align:center;cursor:pointer;box-shadow:inset 0 0 0 1px var(--linha);transition:box-shadow .2s,background .2s}
+.op label{position:relative;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;background:var(--papel);border-radius:4px;padding:10px 4px;font-size:.9375rem;line-height:1.15;text-align:center;cursor:pointer;box-shadow:inset 0 0 0 1px var(--linha);transition:box-shadow .2s,background .2s}
 .op label:hover{box-shadow:inset 0 0 0 1px var(--ouro)}
 .op label:has(:checked){box-shadow:inset 0 0 0 2px var(--tinta);background:#fff}
 .op label:has(:focus-visible){outline:3px solid var(--ouro);outline-offset:3px}
@@ -115,6 +115,11 @@ legend{font-family:var(--serif);font-size:1.5rem;padding:0;margin-bottom:12px}
 .mesa .btn{width:100%}
 .nota{font-size:1rem;line-height:1.4;color:var(--mut);margin-top:10px}
 
+@media(min-width:861px){.conc{padding-block:56px}.conc .cab{margin-bottom:20px}.palco .maq{width:min(100%,max(480px,calc((100svh - 400px)*1.515)));margin-inline:auto}.escolhas{gap:16px}}
+.mat:nth-child(4) img{object-position:100% 50%;transform:scale(1.4);transform-origin:100% 45%}
+.fim .cena img{filter:brightness(1.6) saturate(1.05)}
+.quem dd a{display:inline-flex;align-items:center;min-height:44px}
+
 /* etapas */
 .etapas .wrap{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:0 clamp(24px,4vw,72px)}
 .etapas h2{grid-column:1/-1;margin-bottom:clamp(8px,2vw,32px);max-width:15ch}
@@ -125,7 +130,7 @@ legend{font-family:var(--serif);font-size:1.5rem;padding:0;margin-bottom:12px}
 .passos li{min-height:74svh;display:flex;flex-direction:column;justify-content:center;transition:opacity .5s}
 .passos h3{font-size:clamp(2.4rem,4vw,3.9rem);margin-bottom:16px}
 .passos p{max-width:34ch;font-size:1.2rem}
-.js .passos li:not(.on){opacity:.42}
+.js .passos li:not(.on){opacity:.7}
 
 /* materiais */
 .mats{background:var(--noite);color:var(--papel);overflow:clip}
@@ -158,7 +163,7 @@ legend{font-family:var(--serif);font-size:1.5rem;padding:0;margin-bottom:12px}
 .quem .wrap{display:grid;grid-template-columns:1.12fr .88fr;gap:clamp(24px,4vw,80px);align-items:center}
 .quem .fig{margin-left:calc(var(--pad)*-1.3)}
 .quem .lead{margin-top:22px;color:var(--tinta)}
-.quem dl{display:grid;grid-template-columns:auto 1fr;gap:12px 26px;margin-top:34px;padding-top:28px;border-top:1px solid var(--linha)}
+.quem dl{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:12px 26px;margin-top:34px;padding-top:28px;border-top:1px solid var(--linha)}
 .quem dt{color:var(--mut)}.quem dd{margin:0;font-weight:500}
 
 /* dúvidas */
@@ -281,7 +286,7 @@ footer .cred img{width:132px}
 </div></section>
 
 <section class="sec quem"><div class="wrap">
- <div class="fig"><img src="img/plano-arcos-casa.webp" srcset="img/plano-arcos-casa-m.webp 900w,img/plano-arcos-casa.webp 1800w" sizes="(max-width:860px) 100vw, 58vw" width="1800" height="1188" loading="lazy" alt="Maquete de casa neocolonial com arcos, janelas azuis e telhado de barro em terreno plano"></div>
+ <div class="fig"><img src="img/plano-telhado-casa.webp" srcset="img/plano-telhado-casa-m.webp 900w,img/plano-telhado-casa.webp 1800w" sizes="(max-width:860px) 100vw, 58vw" width="1800" height="1188" loading="lazy" alt="Maquete de casa de varanda com base de pedra, rede e telhado de barro em terreno plano"></div>
  <div><h2>Arquitetura feita em Itagibá</h2><p class="lead">Jackson Palma cria conceitos para diferentes terrenos, estilos e formas de viver. O trabalho vai da primeira ideia ao projeto.</p>
  <dl><dt>Empresa</dt><dd>Jackson Palma Arquitetura &amp; Empreendimentos</dd><dt>Desde</dt><dd>2011</dd><dt>Cidade</dt><dd>Itagibá, Bahia</dd><dt>Instagram</dt><dd><a href="https://www.instagram.com/jacksonpalma.conceito/" target="_blank" rel="noopener">@jacksonpalma.conceito</a></dd></dl></div>
 </div></section>
@@ -292,7 +297,7 @@ footer .cred img{width:132px}
   <button class="mat on" aria-expanded="true"><img src="img/mat-telha.webp" width="1200" height="1000" loading="lazy" alt=""><span><b>Telha de barro</b><em>Pede telhado inclinado e beiral largo. O beiral protege a parede da chuva e faz sombra nas janelas.</em></span></button>
   <button class="mat" aria-expanded="false"><img src="img/mat-madeira.webp" width="1200" height="1000" loading="lazy" alt=""><span><b>Madeira</b><em>Em ripas, filtra o sol e dá privacidade. Do lado de fora, precisa de proteção renovada de tempos em tempos.</em></span></button>
   <button class="mat" aria-expanded="false"><img src="img/mat-pedra.webp" width="1200" height="1000" loading="lazy" alt=""><span><b>Pedra</b><em>Boa para a base da casa e para os muros, onde a parede leva respingo de chuva e batida.</em></span></button>
-  <button class="mat" aria-expanded="false"><img src="img/mat-cobogo.webp" width="1200" height="1000" loading="lazy" alt=""><span><b>Cobogó</b><em>Bloco vazado criado no Recife. Deixa o vento passar, corta o sol forte e desenha a sombra no chão.</em></span></button>
+  <button class="mat" aria-expanded="false"><img src="img/mat-cobogo.webp" width="1200" height="1000" loading="lazy" alt=""><span><b>Cobogó</b><em>Bloco vazado criado no Recife. Deixa o vento passar e corta o sol forte.</em></span></button>
   <button class="mat" aria-expanded="false"><img src="img/mat-arco.webp" width="1200" height="1000" loading="lazy" alt=""><span><b>Cal e cor</b><em>A parede clara reflete o sol e esquenta menos. A cor fica nas janelas e portas, como nas casas antigas da Bahia.</em></span></button>
  </div>
 </div></section>
@@ -333,7 +338,7 @@ document.documentElement.classList.add('js');
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],calmo=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const ZAP='https://wa.me/557381446148?text=';
 const T={aclive:['Sobe','terreno que sobe','M2 38H16C30 38 32 10 46 10H78'],plano:['Plano','terreno plano','M2 26H78'],declive:['Desce','terreno que desce','M2 10H28C42 10 44 38 58 38H78']};
-const E={reto:['Contempo\u00adrânea','casa contemporânea'],arcos:['Neocolonial','casa neocolonial com arcos'],telhado:['De varanda','casa de varanda com telhado aparente']};
+const E={reto:['Contemporânea','casa contemporânea'],arcos:['Neocolonial','casa neocolonial com arcos'],telhado:['De varanda','casa de varanda com telhado aparente']};
 const V=['Receber amigos','Trabalhar em casa','Família grande','Construir por etapas'];
 const porT={aclive:'A garagem fica no nível da rua. Sala e piscina ficam no alto, na parte nivelada.',plano:'A sala abre direto para o quintal e o carro entra coberto, sem degrau no caminho.',declive:'Você entra pela rua, no andar de cima. Embaixo sobra um andar inteiro de frente para o quintal.'};
 const porE={reto:'Laje larga, cobogó, madeira e vidro.',arcos:'Paredes de cal, arcos, esquadrias azuis e telhado de barro.',telhado:'Telhado de duas águas, base de pedra e varanda com rede.'};
@@ -386,6 +391,7 @@ const ms=$$('.mat'),abre=b=>ms.forEach(m=>{m.classList.toggle('on',m===b);m.setA
 ms.forEach(m=>{m.onclick=()=>abre(m);if(matchMedia('(hover:hover) and (min-width:861px)').matches)m.onpointerenter=()=>abre(m)});
 // menu e barra do celular
 $$('#menu a').forEach(a=>a.addEventListener('click',()=>$('#menu').hidePopover()));
+$('#menu').addEventListener('beforetoggle',e=>{const a=e.newState==='open';document.documentElement.style.overflow=a?'hidden':'';$$('.skip,.top,main,footer,#barra').forEach(x=>x.inert=a)});
 const vis=new Set(),ob=new IntersectionObserver(es=>{es.forEach(e=>vis[e.isIntersecting?'add':'delete'](e.target));$('#barra').classList.toggle('vi',!vis.size)});
 $$('.hero,#conceito,#conversa,.fim,footer').forEach(e=>ob.observe(e));
 </script>
